@@ -109,6 +109,7 @@ Frameworks and platforms for measuring retrieval quality, answer faithfulness, a
   - Install: `pip install mlflow`
 - **[Arize Phoenix](https://github.com/Arize-ai/phoenix)** `Official` — LLM observability and evaluation platform with RAG-specific judges.
   - Install: `pip install arize-phoenix`
+- **[Retrieval Lab](https://github.com/DeepakDevLabs18/retrieval-lab)** `Community` — Compare BM25 chunking settings and flag regressions when a previously retrieved evidence phrase falls out of the top K.
 
 ## Graph RAG
 
